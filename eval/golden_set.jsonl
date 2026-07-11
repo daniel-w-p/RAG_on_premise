@@ -1,0 +1,3 @@
+{"id":"negative-001","question":"Jaki będzie harmonogram odbioru odpadów w 2028 roku?","expected_answer":"Brak podstawy w zaindeksowanych dokumentach.","gold_doc_id":null,"gold_passages":[],"should_abstain":true}
+{"id":"negative-002","question":"Ile wynosi opłata za odpady w tej gminie?","expected_answer":"Brak podstawy w zaindeksowanych dokumentach.","gold_doc_id":null,"gold_passages":[],"should_abstain":true}
+

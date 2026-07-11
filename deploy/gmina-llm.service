@@ -1,0 +1,26 @@
+[Unit]
+Description=Gmina RAG llama.cpp server (RTX 4000 Ada)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=gmina-rag
+Group=gmina-rag
+WorkingDirectory=/opt/gmina-rag
+Environment=LLAMA_DIR=/opt/gmina-rag/llama.cpp
+Environment=MODEL_PATH=/opt/gmina-rag/data/models/model.gguf
+Environment=LLAMA_HOST=127.0.0.1
+Environment=LLAMA_PORT=8000
+Environment=LLAMA_CTX_SIZE=8192
+Environment=LLAMA_PARALLEL=3
+Environment=LLAMA_THREADS=16
+ExecStart=/opt/gmina-rag/scripts/start_llama_server.sh
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
+

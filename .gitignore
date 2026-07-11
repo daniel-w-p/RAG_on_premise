@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Gmina RAG - dane lokalne, modele i wyniki
+data/raw/*
+data/processed/*
+data/models/*
+data/qdrant/*
+data/logs/*
+eval/results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/models/.gitkeep
+!data/qdrant/.gitkeep
+!data/logs/.gitkeep
+!eval/results/.gitkeep

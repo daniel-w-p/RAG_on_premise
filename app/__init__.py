@@ -1,0 +1,2 @@
+"""Gmina RAG case study."""
+

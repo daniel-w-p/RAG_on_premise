@@ -1,0 +1,24 @@
+[Unit]
+Description=Gmina RAG FastAPI
+After=network-online.target docker.service gmina-llm.service
+Wants=network-online.target gmina-llm.service
+
+[Service]
+Type=simple
+User=gmina-rag
+Group=gmina-rag
+WorkingDirectory=/opt/gmina-rag
+EnvironmentFile=/opt/gmina-rag/.env
+ExecStart=/opt/gmina-rag/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8080
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/gmina-rag/data
+
+[Install]
+WantedBy=multi-user.target
+
