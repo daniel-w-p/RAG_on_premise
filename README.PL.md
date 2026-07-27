@@ -356,3 +356,11 @@ nie są objęte licencją MIT tego repozytorium. Każdy z tych komponentów jest
 na warunkach określonych przez jego autora lub dostawcę. Przed wdrożeniem, publikacją
 demonstratora albo wykorzystaniem komercyjnym należy sprawdzić w szczególności licencję
 wybranego modelu LLM, modelu embeddingowego oraz zasady wykorzystania dokumentów gminnych.
+
+---
+
+## 16. Obserwowalność i MLOps
+
+Plan wdrożenia Prometheusa, Grafany i MLflow znajduje się w
+[`docs/observability/README.PL.md`](docs/observability/README.PL.md). Rozszerzona kolejność realizacji i
+kryteria odbioru są opisane w [`ROADMAP.md`](ROADMAP.md).

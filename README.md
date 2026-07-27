@@ -353,3 +353,11 @@ not covered by this repository's MIT License. Each component remains subject to 
 specified by its author or provider. Before deployment, publication of the demonstrator,
 or commercial use, verify in particular the licenses of the selected LLM and embedding
 model, as well as the terms governing reuse of municipal documents.
+
+---
+
+## 16. Observability and MLOps
+
+The Prometheus, Grafana, and MLflow deployment plan is documented in
+[`docs/observability/README.EN.md`](docs/observability/README.EN.md). The extended implementation order
+and acceptance criteria are available in [`ROADMAP.md`](ROADMAP.md) (Polish).

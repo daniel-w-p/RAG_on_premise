@@ -1,0 +1,35 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    environment: case-study
+    site: municipality-lab
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  - job_name: linux-server
+    static_configs:
+      - targets: ["host.docker.internal:9100"]
+        labels:
+          device: gpu-server
+
+  # Endpoint powstanie w etapie instrumentacji aplikacji.
+  - job_name: gmina-rag-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:8080"]
+
+  - job_name: raspberry-pi
+    file_sd_configs:
+      - files: ["/etc/prometheus/targets/rpi.yml"]
+        refresh_interval: 30s
+
+  # Plik jest pusty do czasu potwierdzenia zgodności DCGM/RTX 4000 Ada.
+  - job_name: nvidia-gpu
+    file_sd_configs:
+      - files: ["/etc/prometheus/targets/gpu.yml"]
+        refresh_interval: 30s
+

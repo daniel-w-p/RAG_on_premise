@@ -224,6 +224,7 @@ data/models/*
 data/qdrant/*
 data/logs/*
 eval/results/*
+backups/
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/models/.gitkeep
